@@ -1,0 +1,16 @@
+:root {
+  --bg-primary: #050505;
+  --bg-card: #101010;
+  --accent: #ff6b00;
+  --accent-gradient: linear-gradient(135deg, #ff7a00 0%, #ff3d00 100%);
+  --text-primary: #ffffff;
+  --text-secondary: #9a9a9a;
+  --border: rgba(255, 255, 255, 0.08);
+  --max-width: 1440px;
+  --pad-x-desktop: 48px;
+  --pad-x-mobile: 20px;
+  --grid-gap: 24px;
+  --radius-card: 28px;
+  --radius-hero: 40px;
+  --nav-height: 90px;
+}

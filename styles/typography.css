@@ -1,0 +1,65 @@
+body {
+  font-family: "Poppins", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.hero__title {
+  font-size: 96px;
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -4px;
+  margin: 0;
+  max-width: 600px;
+}
+
+.gallery__heading {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  margin: 0;
+}
+
+.hero__lead {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0 0 1.5rem;
+}
+
+.about__text {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.65;
+  margin: 0 0 1.35rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.hero__badge {
+  font-size: 18px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0 1rem;
+}
+
+.card__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+
+.card__meta {
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.partners__label,
+.footer__tagline {
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}

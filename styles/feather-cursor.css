@@ -1,0 +1,55 @@
+/* Curseur stylo + traînée (voir js/feather-cursor.js) */
+
+.feather-root {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  pointer-events: none;
+  display: none;
+}
+
+body.is-feather-cursor {
+  cursor: none;
+}
+
+body.is-feather-cursor .feather-root {
+  display: block;
+}
+
+body.is-feather-cursor a,
+body.is-feather-cursor button,
+body.is-feather-cursor [role="button"],
+body.is-feather-cursor input,
+body.is-feather-cursor textarea,
+body.is-feather-cursor select,
+body.is-feather-cursor label,
+body.is-feather-cursor .nav__toggle {
+  cursor: none;
+}
+
+.feather-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.feather-nib {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin-left: -5px;
+  margin-top: -34px;
+  will-change: transform;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.85));
+  pointer-events: none;
+}
+
+.feather-nib__svg {
+  display: block;
+  width: 26px;
+  height: 34px;
+  transform: rotate(-6deg);
+  transform-origin: 18% 92%;
+}

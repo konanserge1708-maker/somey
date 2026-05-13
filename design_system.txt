@@ -1,0 +1,573 @@
+# Design System — Portfolio Creative Director (Dark Orange UI)
+
+## Vision générale
+
+Interface premium, minimaliste et immersive orientée :
+
+* agence créative,
+* portfolio designer,
+* studio branding,
+* direction artistique.
+
+Style :
+
+* moderne,
+* éditorial,
+* contrasté,
+* cinématographique,
+* dark luxury.
+
+Ambiance :
+
+* noir profond,
+* orange lumineux,
+* grandes typographies bold,
+* images artistiques,
+* beaucoup d’espace négatif.
+
+---
+
+# 1. Structure globale
+
+## Layout principal
+
+* largeur max : `1440px`
+* contenu centré
+* padding horizontal desktop : `48px`
+* padding mobile : `20px`
+
+## Sections
+
+1. Hero fullscreen
+2. Bande logos partenaires
+3. Section présentation
+4. Galerie cards
+5. Footer minimal
+
+---
+
+# 2. Palette de couleurs
+
+## Couleurs principales
+
+### Background principal
+
+```css id="5mnl6o"
+--bg-primary: #050505;
+```
+
+### Surface secondaire
+
+```css id="mqv1vw"
+--bg-card: #101010;
+```
+
+### Orange principal
+
+```css id="3k0l3z"
+--accent: #ff6b00;
+```
+
+### Orange gradient
+
+```css id="p35ms0"
+--accent-gradient:
+linear-gradient(
+135deg,
+#ff7a00 0%,
+#ff3d00 100%
+);
+```
+
+### Texte principal
+
+```css id="j3m4r4"
+--text-primary: #ffffff;
+```
+
+### Texte secondaire
+
+```css id="7f27ys"
+--text-secondary: #9a9a9a;
+```
+
+### Bordures
+
+```css id="ggqq4q"
+--border: rgba(255,255,255,0.08);
+```
+
+---
+
+# 3. Typographie
+
+## Police
+
+Utiliser :
+
+```html id="z7o0e6"
+Poppins
+```
+
+Alternative :
+
+```html id="7g5hsp"
+Inter
+```
+
+---
+
+## Hiérarchie typographique
+
+### Hero Title
+
+```css id="z4r1ri"
+font-size: 96px;
+font-weight: 800;
+line-height: 0.95;
+letter-spacing: -4px;
+```
+
+### Section Title
+
+```css id="73ax9d"
+font-size: 56px;
+font-weight: 700;
+line-height: 1;
+```
+
+### Body Large
+
+```css id="h0v2v0"
+font-size: 22px;
+font-weight: 500;
+line-height: 1.5;
+```
+
+### Body
+
+```css id="3w91fe"
+font-size: 16px;
+line-height: 1.7;
+```
+
+### Caption
+
+```css id="4t2xku"
+font-size: 13px;
+letter-spacing: 1px;
+text-transform: uppercase;
+```
+
+---
+
+# 4. Grid System
+
+## Desktop
+
+```css id="6h9mbw"
+grid-template-columns: repeat(12, 1fr);
+gap: 24px;
+```
+
+## Mobile
+
+```css id="sxfx3n"
+grid-template-columns: 1fr;
+gap: 20px;
+```
+
+---
+
+# 5. Hero Section
+
+## Hauteur
+
+```css id="g9vmlc"
+min-height: 100vh;
+```
+
+## Background
+
+Le hero doit utiliser :
+
+* image portrait fullscreen,
+* overlay orange/rouge,
+* gradient radial sombre.
+
+### Overlay
+
+```css id="n7ub97"
+background:
+linear-gradient(
+180deg,
+rgba(0,0,0,0.1),
+rgba(0,0,0,0.5)
+),
+linear-gradient(
+135deg,
+rgba(255,100,0,0.7),
+rgba(255,40,0,0.4)
+);
+```
+
+---
+
+## Coins arrondis
+
+```css id="9onq6y"
+border-radius: 0 0 40px 40px;
+```
+
+---
+
+# 6. Navbar
+
+## Style
+
+* floating navbar
+* transparente
+* ultra minimaliste
+
+## Height
+
+```css id="5cmqxy"
+height: 90px;
+```
+
+## Logo
+
+```css id="yrq1s6"
+font-size: 24px;
+font-weight: 700;
+```
+
+## Navigation links
+
+```css id="s5xxdr"
+font-size: 14px;
+font-weight: 500;
+```
+
+Espacement :
+
+```css id="7bj0n5"
+gap: 36px;
+```
+
+---
+
+# 7. Boutons
+
+## Bouton primaire
+
+### Style
+
+```css id="2qjv1d"
+background: var(--accent-gradient);
+color: white;
+border-radius: 999px;
+padding: 14px 24px;
+font-weight: 600;
+border: none;
+```
+
+### Hover
+
+```css id="p7q9v4"
+transform: translateY(-2px);
+box-shadow: 0 10px 30px rgba(255,100,0,0.35);
+```
+
+### Transition
+
+```css id="uq7e5v"
+transition: all 0.3s ease;
+```
+
+---
+
+# 8. Hero Content
+
+## Positionnement
+
+* contenu aligné verticalement center
+* texte à gauche
+* image au centre/arrière
+* texte secondaire à droite
+
+---
+
+## Badge texte
+
+```css id="m78kzy"
+font-size: 18px;
+font-weight: 500;
+color: rgba(255,255,255,0.8);
+```
+
+---
+
+## Grand titre
+
+Utiliser :
+
+* largeur max : `600px`
+* énorme impact visuel
+
+---
+
+## Texte secondaire
+
+```css id="pw36m8"
+max-width: 320px;
+font-size: 20px;
+line-height: 1.6;
+```
+
+---
+
+# 9. Trust Logos Section
+
+## Fond
+
+```css id="2glgfo"
+background: #0a0a0a;
+```
+
+## Alignement
+
+* logos en ligne
+* opacity réduite
+
+### Style logo
+
+```css id="0l8kdr"
+opacity: 0.7;
+filter: grayscale(100%);
+```
+
+---
+
+# 10. Section “Shaping Experiences”
+
+## Layout
+
+2 colonnes :
+
+* gauche : titre massif
+* droite : description + CTA
+
+---
+
+## Spacing vertical
+
+```css id="xfw2v7"
+padding: 120px 0;
+```
+
+---
+
+# 11. Cards Galerie
+
+## Style général
+
+* noir/blanc
+* très éditorial
+* images haute qualité
+* cards larges
+
+---
+
+## Taille
+
+```css id="0b08ta"
+height: 420px;
+border-radius: 28px;
+overflow: hidden;
+```
+
+---
+
+## Hover
+
+```css id="7s8t5n"
+transform: translateY(-8px);
+```
+
+---
+
+## Images
+
+```css id="1v1o4o"
+object-fit: cover;
+width: 100%;
+height: 100%;
+filter: grayscale(100%);
+```
+
+---
+
+# 12. Ombres
+
+## Cards
+
+```css id="m7z4g2"
+box-shadow:
+0 10px 40px rgba(0,0,0,0.45);
+```
+
+---
+
+# 13. Animations
+
+## Animation entrée
+
+Utiliser :
+
+```js id="7d0xqs"
+opacity: 0;
+transform: translateY(40px);
+```
+
+Puis :
+
+```js id="3v0nmk"
+opacity: 1;
+transform: translateY(0);
+```
+
+Durée :
+
+```js id="wy4m6l"
+0.8s ease
+```
+
+---
+
+# 14. Responsive
+
+## Tablet
+
+Hero title :
+
+```css id="x1tb6q"
+font-size: 72px;
+```
+
+---
+
+## Mobile
+
+Hero title :
+
+```css id="p3r7r5"
+font-size: 48px;
+line-height: 1;
+```
+
+Navbar :
+
+* hamburger menu
+* CTA réduit
+
+Cards :
+
+```css id="t5uk5q"
+grid-template-columns: 1fr;
+```
+
+---
+
+# 15. Effets visuels importants
+
+## Glow orange
+
+```css id="e9v7b5"
+box-shadow:
+0 0 120px rgba(255,120,0,0.25);
+```
+
+---
+
+## Blur backdrop
+
+```css id="cbuv20"
+backdrop-filter: blur(12px);
+```
+
+---
+
+# 16. Architecture HTML recommandée
+
+```html id="j5g5zl"
+<body>
+
+<header>
+  <nav></nav>
+  <section class="hero"></section>
+</header>
+
+<section class="partners"></section>
+
+<section class="about"></section>
+
+<section class="gallery"></section>
+
+<footer></footer>
+
+</body>
+```
+
+---
+
+# 17. Architecture CSS recommandée
+
+```txt
+styles/
+|
+|-- variables.css
+|-- reset.css
+|-- typography.css
+|-- layout.css
+|-- navbar.css
+|-- hero.css
+|-- buttons.css
+|-- cards.css
+|-- responsive.css
+```
+
+---
+
+# 18. Architecture JS recommandée
+
+## Scripts
+
+* navbar scroll effect
+* reveal animations
+* smooth scrolling
+* mobile menu
+* parallax hero image
+
+---
+
+# 19. Effet parallax conseillé
+
+## Hero image
+
+```js id="wx5y4f"
+translateY(scrollY * 0.2)
+```
+
+---
+
+# 20. Ambiance UX à reproduire
+
+L’interface doit transmettre :
+
+* créativité premium,
+* confiance,
+* sophistication,
+* minimalisme,
+* direction artistique moderne,
+* identité forte.

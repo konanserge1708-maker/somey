@@ -1,0 +1,156 @@
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--pad-x-desktop);
+  padding-right: var(--pad-x-desktop);
+}
+
+.partners {
+  background: #0a0a0a;
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.partners__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+}
+
+.partners__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem 2.5rem;
+}
+
+.partners__item {
+  font-size: 15px;
+  font-weight: 600;
+  opacity: 0.7;
+  filter: grayscale(100%);
+  white-space: nowrap;
+}
+
+.about {
+  padding: 120px 0;
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--pad-x-desktop);
+  align-items: center;
+}
+
+.about__title-wrap {
+  grid-column: span 6;
+  display: flex;
+  justify-content: center;
+}
+
+.about__content {
+  grid-column: span 6;
+  max-width: 34rem;
+  justify-self: start;
+}
+
+.about__title-visual {
+  margin: 0;
+  line-height: 0;
+  font-size: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.about__title-img {
+  display: block;
+  width: 100%;
+  max-width: min(400px, 78%);
+  height: auto;
+  margin-inline: auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.gallery {
+  padding-bottom: 120px;
+}
+
+.gallery__heading {
+  margin-bottom: 3rem;
+}
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--grid-gap);
+}
+
+.footer {
+  padding: 4rem 0 3rem;
+  border-top: 1px solid var(--border);
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  align-items: start;
+}
+
+.footer__brand {
+  max-width: 420px;
+}
+
+.footer__logo {
+  font-size: 24px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.footer__tagline {
+  margin: 0;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+.footer__link {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color 0.25s ease;
+}
+
+.footer__link:hover {
+  color: var(--accent);
+}
+
+.footer__legal {
+  grid-column: 1 / -1;
+  margin: 2rem 0 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

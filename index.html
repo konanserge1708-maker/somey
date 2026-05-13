@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Somey Amegnibo — Graphiste & Creative Xperience</title>
+  <meta name="description" content="Somey Amegnibo : graphiste, direction visuelle, événement Creative Xperience — billets et aperçu vidéo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/variables.css">
+  <link rel="stylesheet" href="styles/reset.css">
+  <link rel="stylesheet" href="styles/typography.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/navbar.css">
+  <link rel="stylesheet" href="styles/hero.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <link rel="stylesheet" href="styles/cards.css">
+  <link rel="stylesheet" href="styles/event.css">
+  <link rel="stylesheet" href="styles/feather-cursor.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+  <div id="feather-root" class="feather-root" aria-hidden="true">
+    <canvas id="feather-canvas" class="feather-canvas" width="300" height="150"></canvas>
+    <div id="feather-nib" class="feather-nib">
+      <svg class="feather-nib__svg" viewBox="0 0 44 56" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Stylo bille stylisé (pointe d’écriture en bas à gauche) -->
+        <path
+          fill="rgba(255,255,255,0.12)"
+          stroke="#ffffff"
+          stroke-width="1.1"
+          stroke-linejoin="round"
+          d="M28 5 L37 7.5 L15 50 L6 45.5 Z"
+        />
+        <path
+          fill="none"
+          stroke="rgba(255,255,255,0.4)"
+          stroke-width="0.75"
+          stroke-linecap="round"
+          d="M21 24 L30 26 M19 31 L28 33"
+        />
+        <path
+          fill="#e8e8e8"
+          stroke="#ffffff"
+          stroke-width="0.6"
+          stroke-linejoin="round"
+          d="M7 44 L14 50 L10.5 52.2 L4 47 Z"
+        />
+        <circle cx="5" cy="46.5" r="1.5" fill="#ffffff" />
+      </svg>
+    </div>
+  </div>
+  <header class="site-header">
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#" class="nav__logo">Somey.</a>
+      <button type="button" class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Ouvrir le menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#evenement">Creative Xperience</a></li>
+        <li><a href="#video-evenement">Vidéo</a></li>
+        <li><a href="#travail">Travail</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--primary nav__cta">Discutons</a>
+    </nav>
+
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img
+          class="hero__image"
+          id="heroImage"
+          src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1920"
+          alt="Création graphique et mise en page éditoriale"
+          width="1920"
+          height="1280"
+          fetchpriority="high"
+        >
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__left">
+          <p class="hero__badge reveal" data-reveal>Identité · Creative Xperience · DA</p>
+          <h1 class="hero__title reveal" data-reveal id="hero-title">Somey Amegnibo</h1>
+        </div>
+        <div class="hero__right">
+          <p class="hero__lead reveal" data-reveal>
+            Graphiste et créatif, Somey relie identité visuelle, édition et scène : découvrez <strong>Creative Xperience</strong>, un rendez-vous pensé pour célébrer la création et rencontrer les acteurs du visuel.
+          </p>
+          <a href="#evenement" class="btn btn--primary hero__btn reveal" data-reveal>L’événement</a>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <section class="partners" aria-label="Clients et collaborations">
+    <div class="container partners__inner">
+      <span class="partners__label">Ils m’ont fait confiance</span>
+      <ul class="partners__list">
+        <li class="partners__item">Maison Nord</li>
+        <li class="partners__item">Studio Lumen</li>
+        <li class="partners__item">Éditions Rivage</li>
+        <li class="partners__item">Atelier 48</li>
+        <li class="partners__item">Collectif Mûr</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about" id="apropos" aria-labelledby="about-title">
+    <div class="container about__grid">
+      <div class="about__title-wrap reveal" data-reveal>
+        <h2 class="about__title-visual" id="about-title">
+          <img
+            class="about__title-img"
+            src="images/1.png"
+            alt="Façonner des expériences visuelles"
+            loading="lazy"
+            decoding="async"
+          >
+        </h2>
+      </div>
+      <div class="about__content reveal" data-reveal>
+        <p class="about__text">
+          Somey articule typo, image et mise en page pour des systèmes graphiques lisibles et durables : identités, affiches, éditions, packaging et visuels digitaux — une même ligne directrice du print au web, du détail à l’ensemble.
+        </p>
+        <a href="#contact" class="btn btn--primary"> Parlons de votre projet </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="event" id="evenement" aria-labelledby="event-title">
+    <div class="container">
+      <header class="event__header reveal" data-reveal>
+        <p class="event__kicker">Événement</p>
+        <h2 class="event__title" id="event-title">Creative Xperience</h2>
+        <p class="event__desc">
+          Une expérience dédiée à la création : échanges, inspiration et rencontres autour du graphisme, de la direction artistique et des projets qui sortent du cadre. Choisissez votre pass et rejoignez le mouvement.
+        </p>
+      </header>
+      <div class="pricing">
+        <article class="price-card price-card--normal reveal" data-reveal>
+          <span class="price-card__badge">Pass</span>
+          <h3 class="price-card__name">Normal</h3>
+          <p class="price-card__amount">10&nbsp;000</p>
+          <p class="price-card__currency">FCFA</p>
+          <ul class="price-card__list">
+            <li>Accès à la journée / programme standard Creative Xperience</li>
+            <li>Accès aux espaces et animations principales</li>
+            <li>Rencontres et networking avec les participants</li>
+          </ul>
+        </article>
+        <article class="price-card price-card--vip reveal" data-reveal>
+          <span class="price-card__badge">Pass</span>
+          <h3 class="price-card__name">VIP</h3>
+          <p class="price-card__amount">15&nbsp;000</p>
+          <p class="price-card__currency">FCFA</p>
+          <ul class="price-card__list">
+            <li>Tous les avantages du pass Normal</li>
+            <li>Accès privilégié ou zone VIP selon organisation</li>
+            <li>Goodies / contenus réservés invités VIP</li>
+          </ul>
+        </article>
+      </div>
+      <div class="event__cta-wrap reveal" data-reveal>
+        <a href="https://app-events.com/events/creative-xperience-2/bea64261-6ccd-4226-a5bc-6dd643fdb7e3/paiement" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Réserver ou prendre contact</a>
+        <p class="event__note">Places limitées — les détails d’envoi ou de paiement sont précisés par l’équipe.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-block" id="video-evenement" aria-labelledby="video-title">
+    <div class="container">
+      <header class="video-block__header reveal" data-reveal>
+        <h2 class="video-block__title" id="video-title">Creative Xperience en vidéo</h2>
+        <p class="video-block__lead">
+          Plongez dans l’ambiance de l’événement 
+        </p>
+      </header>
+      <div class="video-frame reveal" data-reveal>
+        <video
+          src="video.mp4"
+          poster="images/cover.png"
+          controls
+          playsinline
+          preload="metadata"
+        >
+          Votre navigateur ne lit pas la vidéo HTML5. <a href="video.mp4">Télécharger la vidéo</a>.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="travail" aria-labelledby="gallery-title">
+    <div class="container">
+      <h2 class="gallery__heading reveal" data-reveal id="gallery-title">Sélection de travaux</h2>
+      <div class="gallery__grid">
+        <article class="card reveal" data-reveal>
+          <a href="#" class="card__link">
+            <div class="card__media">
+              <img src="images/creas/535093416_122245680536076392_999682201791585928_n.jpg" alt="CREA#1, création graphique" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">CREA#1</h3>
+              <p class="card__meta">Édition · 2026</p>
+            </div>
+          </a>
+        </article>
+        <article class="card reveal" data-reveal>
+          <a href="#" class="card__link">
+            <div class="card__media">
+              <img src="images/creas/537542389_122246177030076392_2067935193393718266_n.jpg" alt="CREA#2, création graphique" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">CREA#2</h3>
+              <p class="card__meta">Édition · 2026</p>
+            </div>
+          </a>
+        </article>
+        <article class="card reveal" data-reveal>
+          <a href="#" class="card__link">
+            <div class="card__media">
+              <img src="images/creas/540676303_122247955964076392_9093137725105910182_n.jpg" alt="CREA#3, création graphique" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">CREA#3</h3>
+              <p class="card__meta">Édition · 2026</p>
+            </div>
+          </a>
+        </article>
+        <article class="card reveal" data-reveal>
+          <a href="#" class="card__link">
+            <div class="card__media">
+              <img src="images/creas/540740455_122247936536076392_5886176346213032373_n.jpg" alt="CREA#4, création graphique" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">CREA#4</h3>
+              <p class="card__meta">Édition · 2026</p>
+            </div>
+          </a>
+        </article>
+        <article class="card reveal" data-reveal>
+          <a href="#" class="card__link">
+            <div class="card__media">
+              <img src="images/creas/541046047_122247945062076392_7948074640140864311_n.jpg" alt="CREA#5, création graphique" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">CREA#5</h3>
+              <p class="card__meta">Édition · 2026</p>
+            </div>
+          </a>
+        </article>
+        <article class="card reveal" data-reveal>
+          <a href="#" class="card__link">
+            <div class="card__media">
+              <img src="images/creas/541624123_122247944990076392_3651241217803268788_n.jpg" alt="CREA#6, création graphique" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">CREA#6</h3>
+              <p class="card__meta">Édition · 2026</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Somey Amegnibo</span>
+        <p class="footer__tagline">Graphisme, direction artistique &amp; Creative Xperience</p>
+      </div>
+      <div class="footer__links">
+        <a href="mailto:contact@example.com" class="footer__link">contact@example.com</a>
+        <a href="https://www.instagram.com" class="footer__link" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.behance.net" class="footer__link" target="_blank" rel="noopener noreferrer">Behance</a>
+      </div>
+      <p class="footer__legal">© <span id="year"></span> — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/feather-cursor.js"></script>
+</body>
+</html>
